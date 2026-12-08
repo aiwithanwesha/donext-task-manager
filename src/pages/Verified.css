@@ -1,0 +1,119 @@
+
+.verified-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  box-sizing: border-box;
+  background:
+    radial-gradient(circle at top left, rgba(139, 92, 246, 0.18), transparent 40%),
+    #090817;
+  color: #f5f3ff;
+  font-family: inherit;
+}
+
+.verified-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 42px 32px;
+  text-align: center;
+  box-sizing: border-box;
+  border: 1px solid rgba(167, 139, 250, 0.2);
+  border-radius: 22px;
+  background: rgba(24, 20, 48, 0.85);
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.35);
+}
+
+.verified-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 38px;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.verified-logo svg {
+  color: #a78bfa;
+}
+
+.verified-icon {
+  width: 88px;
+  height: 88px;
+  margin: 0 auto 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #c4b5fd;
+  background: rgba(139, 92, 246, 0.16);
+  border: 1px solid rgba(167, 139, 250, 0.25);
+}
+
+.verified-label {
+  color: #a78bfa;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.verified-card h1 {
+  margin: 13px 0;
+  font-size: 32px;
+}
+
+.verified-card p {
+  margin: 0 auto 28px;
+  max-width: 330px;
+  color: #aaa4c2;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.verified-button {
+  width: 100%;
+  min-height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border: none;
+  border-radius: 11px;
+  background: linear-gradient(100deg, #8b5cf6, #6366f1);
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.verified-button:hover {
+  transform: translateY(-2px);
+  opacity: 0.92;
+}
+
+.verified-footer {
+  margin-top: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  color: #89829f;
+  font-size: 11px;
+}
+
+.verified-footer svg {
+  color: #a78bfa;
+}
+
+@media (max-width: 480px) {
+  .verified-card {
+    padding: 35px 22px;
+  }
+
+  .verified-card h1 {
+    font-size: 27px;
+  }
+}

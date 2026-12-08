@@ -1,0 +1,222 @@
+
+.action-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 20px;
+  box-sizing: border-box;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(139, 92, 246, 0.18), transparent 35%),
+    radial-gradient(circle at 85% 80%, rgba(192, 38, 211, 0.14), transparent 35%),
+    #090816;
+  font-family: inherit;
+}
+
+.action-card {
+  position: relative;
+  width: 100%;
+  max-width: 460px;
+  padding: 48px 38px 30px;
+  box-sizing: border-box;
+  text-align: center;
+  border: 1px solid rgba(167, 139, 250, 0.22);
+  border-radius: 24px;
+  background: rgba(22, 18, 43, 0.88);
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(18px);
+  animation: actionAppear 0.6s ease;
+}
+
+.action-icon {
+  width: 88px;
+  height: 88px;
+  margin: 0 auto 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #c4b5fd;
+  background: rgba(139, 92, 246, 0.15);
+  border: 1px solid rgba(167, 139, 250, 0.3);
+  box-shadow: 0 0 35px rgba(139, 92, 246, 0.15);
+  animation: iconFloat 3s ease-in-out infinite;
+}
+
+.action-icon.success {
+  color: #86efac;
+  background: rgba(34, 197, 94, 0.12);
+  border-color: rgba(134, 239, 172, 0.35);
+  box-shadow: 0 0 35px rgba(34, 197, 94, 0.15);
+}
+
+.action-icon.error {
+  color: #fca5a5;
+  background: rgba(239, 68, 68, 0.12);
+  border-color: rgba(252, 165, 165, 0.3);
+}
+
+.action-label {
+  display: inline-block;
+  margin-bottom: 13px;
+  color: #a78bfa;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.action-card h1 {
+  margin: 0 0 15px;
+  color: #f5f3ff;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.action-card p {
+  margin: 0 auto 28px;
+  max-width: 350px;
+  color: #aaa3c5;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.action-button {
+  width: 100%;
+  min-height: 50px;
+  padding: 13px 20px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #8b5cf6, #c026d3);
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 25px rgba(139, 92, 246, 0.22);
+}
+
+.action-button:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(139, 92, 246, 0.35);
+}
+
+.action-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.action-card .action-error {
+  margin: 15px 0 0;
+  color: #fca5a5;
+  font-size: 12px;
+}
+
+.action-back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin: 25px auto 0;
+  padding: 8px 12px;
+  border: none;
+  background: transparent;
+  color: #c4b5fd;
+  font-size: 13px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.action-back:hover {
+  color: white;
+}
+
+.action-footer {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(196, 181, 253, 0.12);
+  color: #827a9f;
+  font-size: 12px;
+}
+
+.action-footer span {
+  margin-right: 5px;
+  color: #c4b5fd;
+  text-shadow: 0 0 12px #a78bfa;
+}
+
+@keyframes actionAppear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes iconFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@media (max-width: 600px) {
+  .action-page {
+    padding: 20px 15px;
+  }
+
+  .action-card {
+    padding: 38px 23px 25px;
+    border-radius: 20px;
+  }
+
+  .action-card h1 {
+    font-size: 25px;
+  }
+
+  .action-card p {
+    font-size: 13px;
+  }
+
+  .action-icon {
+    width: 76px;
+    height: 76px;
+  }
+}
+
+.action-input {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  box-sizing: border-box;
+  margin-bottom: 14px;
+  padding: 12px 15px;
+  border: 1px solid rgba(167, 139, 250, 0.25);
+  border-radius: 10px;
+  outline: none;
+  background: rgba(9, 8, 22, 0.7);
+  color: #f5f3ff;
+  font-family: inherit;
+  font-size: 13px;
+  transition: border-color 0.2s ease;
+}
+
+.action-input:focus {
+  border-color: #a78bfa;
+}
+
+.action-input::placeholder {
+  color: #827a9f;
+}
+
+.action-card form {
+  width: 100%;
+}
+
+.action-card form .action-button {
+  margin-top: 5px;
+}
