@@ -1,112 +1,192 @@
-# ✦ DoNext — Smart Task Management
+<!-- ==================== HEADER ==================== -->
+<div align="center">
 
-\<p align="center">   \<strong>Plan Better. Stay Focused. Get Things Done.\</strong> \</p>
+  <!-- Animated Wave Header -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=180&section=header&text=%E2%9C%A6%20DoNext&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Plan%20Better.%20Stay%20Focused.%20Get%20Things%20Done.&descAlignY=58&descSize=18" width="100%" alt="DoNext Header Banner" />
 
-\<p align="center">   A modern and responsive task management application designed to help you organize tasks, manage priorities, and stay productive. \</p>
+  <!-- Typing Tagline -->
+  <a href="https://donext-6f06e.web.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=7655E8&center=true&vCenter=true&width=680&lines=Smart+Cloud-Synced+Task+Management;Drag+%26+Drop+Priorities+in+Real+Time;Track+Productivity+with+Visual+Analytics" alt="Typing SVG" />
+  </a>
 
-\<p align="center">   \<a href="[https://donext-6f06e.web.app/](https://donext-6f06e.web.app/)">🌐 Live Demo\</a> •   \<a href="[https://github.com/aiwithanwesha](https://github.com/aiwithanwesha)">GitHub Profile\</a> \</p>
+  <br />
+
+  <!-- Action CTA Buttons -->
+  <p align="center">
+    <a href="https://donext-6f06e.web.app/">
+      <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Launch_DoNext-7655E8?style=for-the-badge&logoColor=white" alt="Live Demo" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/aiwithanwesha/donext-task-manager/stargazers">
+      <img src="https://img.shields.io/github/stars/aiwithanwesha/donext-task-manager?style=for-the-badge&color=FFCA28&logo=github" alt="Stars" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/aiwithanwesha/donext-task-manager/issues">
+      <img src="https://img.shields.io/badge/🐞_REPORT_ISSUE-Feedback-24292e?style=for-the-badge&logo=github" alt="Report Issue" />
+    </a>
+  </p>
+
+  <!-- Tech Stack Pills -->
+  <p align="center">
+    <img src="https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React 19" />
+    <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+    <img src="https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white" alt="Firebase" />
+    <img src="https://img.shields.io/badge/dnd--kit-6E56CF?style=for-the-badge" alt="dnd-kit" />
+    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  </p>
+
+  <!-- Quick Jump Nav -->
+  <p align="center">
+    <a href="#-live-showcase">Showcase</a> •
+    <a href="#-overview">Overview</a> •
+    <a href="#-key-features">Features</a> •
+    <a href="#-tech-stack">Tech Stack</a> •
+    <a href="#-getting-started">Installation</a> •
+    <a href="#-security">Security</a>
+  </p>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=2" width="100%" />
+
+<br />
+
+<!-- ==================== LIVE SHOWCASE (SCREENSHOTS) ==================== -->
+## 📸 Live Showcase
+
+<div align="center">
+  <a href="https://donext-6f06e.web.app/">
+    <!-- 1. Main Hero Screenshot -->
+    <img src="./screenshots/hero-dashboard.jpg" alt="DoNext Main Dashboard" width="92%" />
+  </a>
+  <p><sub><b>Main Productivity Dashboard</b> — Real-time task tracking, priority badges, and completion analytics.</sub></p>
+</div>
+
+<br />
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <!-- 2. Calendar / Analytics Screenshot -->
+      <img src="./screenshots/calendar-analytics.jpg" alt="Upcoming Calendar & Stats" width="100%" />
+      <br />
+      <sub><b>📅 Upcoming Calendar & Stats</b> — Organize deadlines by date.</sub>
+    </td>
+    <td width="50%" align="center">
+      <!-- 3. Drag & Drop / Task Modal Screenshot -->
+      <img src="./screenshots/drag-drop.jpg" alt="Drag and Drop Reordering" width="100%" />
+      <br />
+      <sub><b>🖱️ Drag & Drop Workflow</b> — Smooth task prioritization with <code>dnd-kit</code>.</sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>🌓 Click to Compare Light Mode vs. Dark Mode</b></summary>
+<br />
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="./screenshots/hero-dashboard.jpg" alt="Dark Mode" width="100%" />
+      <br />
+      <sub><b>🌙 Dark Theme</b></sub>
+    </td>
+    <td width="50%" align="center">
+      <!-- 4. Light Mode Screenshot -->
+      <img src="./screenshots/theme-light.jpg" alt="Light Mode" width="100%" />
+      <br />
+      <sub><b>☀️ Light Theme</b></sub>
+    </td>
+  </tr>
+</table>
+</details>
+
+<br />
+
+## ✦ Overview
+
+**DoNext** is a sleek, responsive, and cloud-synced task management web application built to transform chaotic daily to-do lists into structured, achievable goals.
+
+Powered by **React 19** and **Firebase**, every task, priority change, and completion metric syncs securely in real time—making it an ideal companion for students, developers, and busy professionals.
 
 ---
 
-## 📌 About DoNext
+## ✨ Key Features
 
-**DoNext** is a smart task management web application built with React and Firebase. It provides a clean interface for managing daily tasks, tracking progress, and organizing work efficiently.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔐 Secure Authentication</h3>
+      Complete user auth flow via Firebase—featuring email/password sign-in, registration, email verification, and password recovery.
+    </td>
+    <td width="50%" valign="top">
+      <h3>☁️ Real-Time Cloud Sync</h3>
+      Backed by Cloud Firestore so user-specific tasks stay updated instantaneously across sessions.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📝 Smart Task Management</h3>
+      Create, edit, complete, categorize, and delete tasks with custom due dates and instant filtering.
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 Productivity Dashboard</h3>
+      Monitor task statistics, completion rates, and category-wise progress at a glance.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📅 Upcoming Calendar</h3>
+      Visualize upcoming deadlines and organize schedules cleanly by date.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎯 Priority Management</h3>
+      Triage workloads effortlessly with color-coded <b>High</b>, <b>Medium</b>, and <b>Low</b> priority tags.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🖱️ Drag & Drop Sorting</h3>
+      Intuitive, accessible drag-and-drop task reordering powered by <code>dnd-kit</code>.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌓 Dark & Light Themes</h3>
+      One-click theme switcher tailored for both bright workspaces and late-night focus sessions.
+    </td>
+  </tr>
+</table>
 
-Users can create an account, manage personal tasks, set priorities and due dates, and access their task data through cloud synchronization.
-
-## ✨ Features
-
-- **User Authentication** — Sign up and log in using email and password.
-- **Email Verification** — Verify email addresses before accessing task management features.
-- **Password Recovery** — Reset forgotten passwords through email.
-- **Task Management** — Create, edit, complete, and delete tasks.
-- **Task Priorities** — Organize tasks by High, Medium, and Low priority.
-- **Categories** — Separate tasks into Study, Personal, and Work.
-- **Upcoming Tasks** — View upcoming deadlines using a calendar.
-- **Dashboard Analytics** — Track task statistics and completion progress.
-- **Drag & Drop** — Reorder tasks easily.
-- **Real-time Cloud Sync** — Store and synchronize user-specific tasks with Firebase Firestore.
-- **Dark & Light Mode** — Switch between themes.
-- **Responsive Design** — Designed for desktop and mobile screens.
+---
 
 ## 🛠️ Tech Stack
 
-| Technology              | Purpose                       |
-| ----------------------- | ----------------------------- |
-| React.js                | Frontend library              |
-| Vite                    | Development and build tool    |
-| JavaScript              | Application logic             |
-| CSS3                    | Styling and responsive layout |
-| Firebase Authentication | User authentication           |
-| Cloud Firestore         | Cloud database                |
-| React Router            | Client-side routing           |
-| dnd-kit                 | Drag and drop functionality   |
-| Lucide React            | Icons                         |
-
-## 📸 Live Application
-
-**Try DoNext:** [https://donext-6f06e.web.app/](https://donext-6f06e.web.app/)
-
-## 💻 Run Locally
-
-Follow these steps to run the project on your computer.
-
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/aiwithanwesha/donext-task-manager.git
-```
-
-**2. Open the project folder**
-
-```bash
-cd donext-task-manager
-```
-
-**3. Install dependencies**
-
-```bash
-npm install
-```
-
-**4. Configure Firebase**
-
-Create a `.env.local` file in the project root and add your Firebase configuration using the environment variable names referenced in `src/firebase.js`.
-
-You need to configure Firebase Authentication (Email/Password) and Cloud Firestore for the application to work correctly.
-
-**5. Start the development server**
-
-```bash
-npm run dev
-```
-
-Open the local URL displayed in your terminal.
-
-**6. Build for production**
-
-```bash
-npm run build
-```
-
-## 🔐 Security Notes
-
-- Firebase configuration should be provided through environment variables.
-- Never upload `.env.local` or other private environment files to GitHub.
-- Firestore security rules should restrict users to accessing their own task data.
-
-## 👩‍💻 Developer
-
-**Anwesha Santra**
-
-B.Tech — Computer Science & Engineering (AIML)
-
-- GitHub: [@aiwithanwesha](https://github.com/aiwithanwesha)
+| Category | Technology | Purpose |
+| :--- | :--- | :--- |
+| **UI Library** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) **React 19** | Component-based frontend architecture |
+| **Build Tool** | ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) **Vite** | Ultra-fast HMR dev server & production bundler |
+| **Routing** | ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white) **React Router** | Seamless SPA navigation & route protection |
+| **Drag & Drop** | ![dnd-kit](https://img.shields.io/badge/dnd--kit-6E56CF?style=flat-square) **dnd-kit** | Modern, lightweight drag-and-drop interactions |
+| **Icons & Styling** | ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) **CSS3 & Lucide** | Responsive layouts & crisp vector iconography |
+| **Backend & DB** | ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) **Auth & Firestore** | Authentication, real-time NoSQL DB & hosting |
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Made with care by DoNext. ✦\</strong>
-&#x20; \<br/>
-&#x20; Crafted by Anwesha.
-\</p>
+## 📂 Project Architecture
+
+```text
+donext-task-manager/
+├── public/                     # Static assets & favicon
+├── screenshots/                # README preview images
+│   ├── hero-dashboard.png
+│   ├── calendar-analytics.png
+│   ├── drag-drop.png
+│   └── theme-light.png
+├── src/
+│   ├── components/             # Reusable UI components
+│   ├── pages/                  # Application route pages
+│   ├── context/                # Auth & Theme state providers
+│   ├── firebase.js             # Firebase SDK initialization
+│   ├── App.jsx                 # Main router & layout wrapper
+│   └── main.jsx                # React DOM entry point
+├── .env.local                  # Firebase credentials (git-ignored)
+└── package.json                # Dependencies & scripts
