@@ -1,8 +1,8 @@
 <!-- ==================== HEADER ==================== -->
 <div align="center">
 
-  <!-- Animated Wave Header -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=180&section=header&text=%E2%9C%A6%20DoNext&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Plan%20Better.%20Stay%20Focused.%20Get%20Things%20Done.&descAlignY=58&descSize=18" width="100%" alt="DoNext Header Banner" />
+ <!-- Animated Wave Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=200&section=header&text=%E2%9C%A6%20DoNext&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=30&desc=Plan%20Better.%20Stay%20Focused.%20Get%20Things%20Done.&descAlignY=52&descSize=18" width="100%" alt="DoNext Header Banner" />
 
   <!-- Typing Tagline -->
   <a href="https://donext-6f06e.web.app/">
@@ -35,15 +35,15 @@
     <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   </p>
 
-  <!-- Quick Jump Nav -->
-  <p align="center">
-    <a href="#-live-showcase">Showcase</a> •
-    <a href="#-overview">Overview</a> •
-    <a href="#-key-features">Features</a> •
-    <a href="#-tech-stack">Tech Stack</a> •
-    <a href="#-getting-started">Installation</a> •
-    <a href="#-security">Security</a>
-  </p>
+<!-- Quick Jump Nav -->
+<p align="center">
+  <a href="#live-showcase">📸 Showcase</a> •
+  <a href="#overview">✦ Overview</a> •
+  <a href="#key-features">✨ Features</a> •
+  <a href="#tech-stack">🛠️ Tech Stack</a> •
+  <a href="#project-architecture">📂 Architecture</a> •
+  <a href="#security">🔐 Security</a>
+</p>
 
 </div>
 
@@ -53,7 +53,7 @@
 
 <!-- ==================== LIVE SHOWCASE (SCREENSHOTS) ==================== -->
 ## 📸 Live Showcase
-
+<a id="live-showcase"></a>
 <div align="center">
   <a href="https://donext-6f06e.web.app/">
     <!-- 1. Main Hero Screenshot -->
@@ -104,7 +104,7 @@
 <br />
 
 ## ✦ Overview
-
+<a id="overview"></a>
 **DoNext** is a sleek, responsive, and cloud-synced task management web application built to transform chaotic daily to-do lists into structured, achievable goals.
 
 Powered by **React 19** and **Firebase**, every task, priority change, and completion metric syncs securely in real time—making it an ideal companion for students, developers, and busy professionals.
@@ -112,7 +112,7 @@ Powered by **React 19** and **Firebase**, every task, priority change, and compl
 ---
 
 ## ✨ Key Features
-
+<a id="key-features"></a>
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -159,7 +159,7 @@ Powered by **React 19** and **Firebase**, every task, priority change, and compl
 ---
 
 ## 🛠️ Tech Stack
-
+<a id="tech-stack"></a>
 | Category | Technology | Purpose |
 | :--- | :--- | :--- |
 | **UI Library** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) **React 19** | Component-based frontend architecture |
@@ -172,15 +172,15 @@ Powered by **React 19** and **Firebase**, every task, priority change, and compl
 ---
 
 ## 📂 Project Architecture
-
+<a id="project-architecture"></a>
 ```text
 donext-task-manager/
 ├── public/                     # Static assets & favicon
 ├── screenshots/                # README preview images
-│   ├── hero-dashboard.png
-│   ├── calendar-analytics.png
-│   ├── drag-drop.png
-│   └── theme-light.png
+│   ├── hero-dashboard.jpg
+│   ├── calendar-analytics.jpg
+│   ├── drag-drop.jpg
+│   └── theme-light.jpg
 ├── src/
 │   ├── components/             # Reusable UI components
 │   ├── pages/                  # Application route pages
@@ -190,3 +190,36 @@ donext-task-manager/
 │   └── main.jsx                # React DOM entry point
 ├── .env.local                  # Firebase credentials (git-ignored)
 └── package.json                # Dependencies & scripts
+```
+<!-- ==================== SECURITY ==================== -->
+<a id="security"></a>
+## 🔐 Security
+
+DoNext leverages Firebase services to ensure secure authentication and isolated user data:
+
+- **Firebase Authentication:** Manages user identity, email verification, and password recovery.
+- **Firestore Security Rules:** Enforces database access control so users can only read and write their own tasks.
+- **UID Data Isolation:** Task documents are strictly partitioned by each user's unique Firebase UID.
+- **Environment Protection:** `.env.local` is excluded via `.gitignore` so API keys and sensitive configurations are never committed to GitHub.
+
+---
+
+<!-- ==================== FUTURE ENHANCEMENTS ==================== -->
+<a id="future-enhancements"></a>
+## 🔮 Future Enhancements
+
+- 🔔 Smart task reminders and push notifications
+- 📈 Advanced weekly and monthly productivity reports
+- 🔍 Enhanced multi-filter and keyword task search
+- 📱 Progressive Web App (PWA) support for mobile devices
+- 📤 Task export (CSV / JSON) and backup functionality
+
+<!-- ==================== FOOTER ==================== -->
+
+<div align="center">
+  <img
+  src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=180&section=footer&text=%E2%9C%A6%20Made%20with%20care%20by%20DoNext%20-%20Crafted%20by%20Anwesha&fontSize=12&fontColor=ffffff&fontAlignY=75&animation=fadeIn"
+  width="100%"
+  alt="DoNext Footer Banner"
+/>
+</div>
